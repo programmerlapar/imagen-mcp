@@ -1,0 +1,41 @@
+{
+  "name": "imagen-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for image generation and editing through OpenRouter's Image API",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/programmerlapar/imagen-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "openrouter",
+    "image-generation",
+    "image-editing",
+    "typescript"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "imagen-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --import tsx --test test/*.test.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
